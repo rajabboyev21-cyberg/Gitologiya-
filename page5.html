@@ -1,0 +1,160 @@
+﻿<HTML><BODY><!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<title></title>
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background: url('your-background.jpg') no-repeat center center fixed;
+    background-size: cover;
+    padding: 20px;
+    color: #004d00;
+}
+h2 {
+    text-align: center;
+    color: #006600;
+}
+.test-container {
+    background-color: rgba(255,255,255,0.85);
+    padding: 20px;
+    border-radius: 10px;
+    max-width: 800px;
+    margin: auto;
+}
+.question {
+    margin-bottom: 15px;
+}
+button {
+    background-color: #006600;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    margin-top: 10px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+button:hover {
+    background-color: #004d00;
+}
+#result {
+    font-weight: bold;
+    margin-top: 20px;
+    font-size: 18px;
+    color: #cc0000;
+}
+</style>
+</head>
+<body>
+
+<div class="test-container">
+<h2>Gistologiya Test Savollari</h2>
+
+<form id="quizForm">
+
+<div class="question">
+<p>1. Epitel to‘qimaning asosiy vazifasi nima?</p>
+<input type="radio" name="q1" value="0"> Qon aylanishini ta’minlash<br>
+<input type="radio" name="q1" value="1"> Himoya va qoplama<br>
+<input type="radio" name="q1" value="0"> Harakatni ta’minlash<br>
+<input type="radio" name="q1" value="0"> Signal uzatish
+</div>
+
+<div class="question">
+<p>2. Epitel to‘qima hujayralari qayerga yopishgan?</p>
+<input type="radio" name="q2" value="0"> Qon tomirlarga<br>
+<input type="radio" name="q2" value="1"> Bazal membranaga<br>
+<input type="radio" name="q2" value="0"> Mushak tolalariga<br>
+<input type="radio" name="q2" value="0"> Hujayralararo modda bilan erkin
+</div>
+
+<div class="question">
+<p>3. Ko‘p qatlamli silliq epitel qayerda uchraydi?</p>
+<input type="radio" name="q3" value="1"> Teri epidermisi<br>
+<input type="radio" name="q3" value="0"> Buyrak kanaliklari<br>
+<input type="radio" name="q3" value="0"> O‘pka alveolalari<br>
+<input type="radio" name="q3" value="0"> Ichak qoplamlari
+</div>
+
+<div class="question">
+<p>4. Bog‘lovchi to‘qimaning asosiy tarkibiy qismi nima?</p>
+<input type="radio" name="q4" value="0"> Hujayralar qatlamlari<br>
+<input type="radio" name="q4" value="1"> Hujayralararo modda va tolalar<br>
+<input type="radio" name="q4" value="0"> Nerv tolalari<br>
+<input type="radio" name="q4" value="0"> Apikal membrana
+</div>
+
+<div class="question">
+<p>5. Qon qaysi to‘qima turiga kiradi?</p>
+<input type="radio" name="q5" value="1"> Bog‘lovchi to‘qimaga<br>
+<input type="radio" name="q5" value="0"> Epitel to‘qimaga<br>
+<input type="radio" name="q5" value="0"> Mushak to‘qimaga<br>
+<input type="radio" name="q5" value="0"> Nerv to‘qimaga
+</div>
+
+<div class="question">
+<p>6. Yog‘ to‘qimasining asosiy vazifasi nima?</p>
+<input type="radio" name="q6" value="0"> Gaz almashinuvi<br>
+<input type="radio" name="q6" value="1"> Energiya zahirasi va organlarni himoya qilish<br>
+<input type="radio" name="q6" value="0"> Signal uzatish<br>
+<input type="radio" name="q6" value="0"> Mushak harakati
+</div>
+
+<div class="question">
+<p>7. Epitel to‘qima apikal yuzasi nimaga aloqada bo‘ladi?</p>
+<input type="radio" name="q7" value="0"> Bazal membraga<br>
+<input type="radio" name="q7" value="1"> Tashqi muhit yoki organ ichki qoplamiga<br>
+<input type="radio" name="q7" value="0"> Nerv tolalariga<br>
+<input type="radio" name="q7" value="0"> Mushak tolalariga
+</div>
+
+<div class="question">
+<p>8. Kollagen tolalari qaysi vazifani bajaradi?</p>
+<input type="radio" name="q8" value="1"> Mustahkamlikni ta’minlash<br>
+<input type="radio" name="q8" value="0"> Signal uzatish<br>
+<input type="radio" name="q8" value="0"> Yog‘ saqlash<br>
+<input type="radio" name="q8" value="0"> Kislorod tashish
+</div>
+
+<div class="question">
+<p>9. Epitel to‘qima qaysi tizimda sezgi funktsiyasini bajaradi?</p>
+<input type="radio" name="q9" value="1"> Sezgi organlarida (til, burun, quloq)<br>
+<input type="radio" name="q9" value="0"> Mushak tizimida<br>
+<input type="radio" name="q9" value="0"> Skelet tizimida<br>
+<input type="radio" name="q9" value="0"> Qon tizimida
+</div>
+
+<div class="question">
+<p>10. Bog‘lovchi to‘qimaning elastik to‘qimasi qayerda uchraydi?</p>
+<input type="radio" name="q10" value="0"> Suyakda<br>
+<input type="radio" name="q10" value="0"> Yog‘da<br>
+<input type="radio" name="q10" value="1"> Qon tomirlar devorida<br>
+<input type="radio" name="q10" value="0"> Epitel qoplamida
+</div>
+
+<button type="button" onclick="checkQuiz()">Natijani Ko‘rsatish</button>
+</form>
+
+<div id="result"></div>
+</div>
+
+<script>
+function checkQuiz() {
+    var total = 10;
+    var score = 0;
+    for (var i = 1; i <= total; i++) {
+        var q = document.getElementsByName('q'+i);
+        for (var j = 0; j < q.length; j++) {
+            if (q[j].checked && q[j].value == "1") {
+                score++;
+            }
+        }
+    }
+    document.getElementById('result').innerHTML = "Sizning natijangiz: " + score + " / " + total;
+}
+</script>
+
+</body>
+</html>
+
+</BODY></HTML>

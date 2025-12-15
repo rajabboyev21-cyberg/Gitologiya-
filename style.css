@@ -1,0 +1,57 @@
+body {
+    font-family: Arial, sans-serif;
+    background: url('https://i.ibb.co/0YkQ9pB/background.jpg') no-repeat center center fixed;
+    background-size: cover;
+    color: #000;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    background-color: rgba(255, 255, 255, 0.9);
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+h1, h2, h3 {
+    text-align: center;
+    color: #004d00;
+}
+
+img {
+    display: block;
+    margin: 20px auto;
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+nav {
+    text-align: center;
+    margin-top: 20px;
+}
+
+nav a {
+    margin: 5px;
+    padding: 10px 15px;
+    text-decoration: none;
+    background-color: #007700;
+    color: #fff;
+    border-radius: 5px;
+}
+
+nav a:hover {
+    background-color: #004d00;
+}
+
+.test-question {
+    margin: 15px 0;
+}
+
+.result {
+    font-weight: bold;
+    color: red;
+    margin-top: 15px;
+}
